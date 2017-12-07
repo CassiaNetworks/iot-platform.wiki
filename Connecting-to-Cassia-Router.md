@@ -8,3 +8,6 @@ ssh -P 20022 cassia@IP_ADDR
 ``` 
 Root privilege is supported. type `su` for switching, and password is `cassia` also.
 
+### Configuration Tips
+- Make sure the DNS in `/etc/resolv.conf` is correct.
+- Please append your application script to `/root/start.sh` file, as a service to start with the OS.
