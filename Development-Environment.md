@@ -1,10 +1,10 @@
-# Installing SSH
+### Installing SSH
 To get started, you will need a computer with an SSH client. `SCP` is usually included with an SSH installation and is often used to copy files between Cassia Router and your development system.
 
-### Linux & Mac
+##### Linux & Mac
 Generally, `ssh` is build-in on most of linux OS, you can get it via Terminal application.
 
-### Windows
+##### Windows
 We suggest you install a native `Git` client which will provide `ssh`.
 Here are some of tools:
 
@@ -13,5 +13,5 @@ Here are some of tools:
 
 Other tools like Putty, Puttyman are recommended also.
 
-# Physical Environment
+### Physical Environment
 A Raspberry Pi 2 (Arm7, Unbuntu 16.04) is recommend, you can compile your code on the Physical Environment, and then use `SCP` copy binary to Cassia Router.
