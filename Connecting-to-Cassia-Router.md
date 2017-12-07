@@ -8,6 +8,13 @@ ssh -p20022 cassia@X.X.X.X
 ``` 
 Root privilege is supported. type `su` for switching, and password is `cassia` also.
 
+
+### Copy file to Cassia Router
+Use SCP to copy file form your development environment to Router.
+```
+scp -P 20022 FILENAME cassia@X.X.X.X:~/
+```
+
 ### Configuration Tips
 - Make sure the DNS in `/etc/resolv.conf` is correct.
 - Please append your application script to `/root/start.sh` file, as a service to start with the OS.
