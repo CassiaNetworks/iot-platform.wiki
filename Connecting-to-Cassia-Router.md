@@ -1,20 +1,20 @@
 ### Obtaining IP address
-Please connect router to network(Local/Internet), to ensure you computer can access the router via IP addr.
+Please connect your router to a network(Local/Internet). Connect your computer to the same network. Make sure that your computer can access the router via its IP address.
 
-### Use SSH connect to Cassia Router
-Use ssh to login router, the default password is `cassia`.
+### Use SSH to connect to Cassia Router
+Use ssh to login Cassia router, the default password is `cassia`.
 ```
-ssh -p20022 cassia@X.X.X.X
+ssh -p 20022 cassia@X.X.X.X
 ``` 
-Root privilege is supported. type `su` for switching, and password is `cassia` also.
+Root privilege is supported. Type `su` to switch to root. The password is `cassia` too.
 
 
 ### Copy file to Cassia Router
-Use SCP to copy file form your development environment to Router.
+Use SCP to copy file form your development environment to Cassia Router.
 ```
-scp -P 20022 FILENAME cassia@X.X.X.X:~/
+scp -p 20022 FILENAME cassia@X.X.X.X:~/
 ```
 
 ### Configuration Tips
-- Make sure the DNS in `/etc/resolv.conf` is correct.
-- Please append your application script to `/root/start.sh` file, as a service to start with the OS.
+- Make sure the DNS settings in `/etc/resolv.conf` is correct.
+- Please append your application script to `/root/start.sh` file, as a service to start together with the OS boots.
