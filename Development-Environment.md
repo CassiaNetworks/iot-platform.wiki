@@ -14,6 +14,6 @@ Here are some of tools:
 Other tools like Putty, Puttyman are recommended also.
 
 ### Physical Environment
-A 32bits Raspberry Pi 2 (Model B v1.1, armv7hl, Ubuntu 16.04, kernel 4.4.38) is recommended, you can compile your code on the Physical Environment, and then use `SCP` copy binary to Cassia Router.
+A 32bits Raspberry Pi2 (Model B v1.1, armv7hl, Ubuntu 16.04, kernel 4.4.38) is recommended. You can compile your code on the physical environment, and then use `SCP` to copy binary to Cassia Router.
 
-If you use the Pi as development environment, please use `lsb_release -a` for get more detail to ensure consistency between Pi and Cassia Router.
+If you use Pi2 as development environment, please use `lsb_release -a` to get more details to ensure consistency between Pi and Cassia Router.
