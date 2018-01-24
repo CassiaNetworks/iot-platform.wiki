@@ -2,11 +2,11 @@
 To get started, you will need a computer with an SSH client. `SCP` is usually included with an SSH installation and is often used to copy files between Cassia Router and your development system.
 
 ##### Linux & Mac
-Generally, `ssh` is build-in on most of linux OS, you can get it via Terminal application.
+Generally, `ssh` is build-in with most of linux OS, you can get it via Terminal application.
 
 ##### Windows
-We suggest you install a native `Git` client which will provide `ssh`.
-Here are some of tools:
+We suggest you to install a native `Git` client which will provide `ssh`.
+Here are some tools:
 
 - https://gitextensions.github.io
 - https://desktop.github.com
