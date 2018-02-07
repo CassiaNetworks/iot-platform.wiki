@@ -1,4 +1,4 @@
-### Support 3rd Party Application on Cassia Routers
+### Support 3rd Party Application 
 1. [Development Environment](Development-Environment)
 2. [Connecting to Cassia Router](Connecting-to-Cassia-Router)
 3. Languages
