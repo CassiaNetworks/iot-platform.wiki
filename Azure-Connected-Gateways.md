@@ -160,6 +160,8 @@ Discover GATT characteristics in service | `discoverallgattcharacteristics` | Di
 }
 ```
 
+***
+
 ### Read a Characteristic by handle
 Type | JSON Key | Description
 --- | --- | ---
@@ -177,6 +179,8 @@ Read a Characteristic | `readCharacteristic` | Return the value of a Characteris
       }
 }
 ```
+
+***
 
 ### Write a Characteristic by handle
 Type | JSON Key | Description
