@@ -7,5 +7,5 @@
     - [Python](Use-Python)
     - [Nodejs](Use-Nodejs)
         - [Cassia NPM](Cassia-NPM)
-        - [Azure](Azure-Connected-Gateways)
+        - [Azure (Beta)](Azure-Connected-Gateways-(Beta))
 4. [Build in Utils & Packages](Build-in-Utils-&-Packages)
