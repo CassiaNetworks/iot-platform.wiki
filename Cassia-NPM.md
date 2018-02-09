@@ -132,7 +132,8 @@ let CassiaClient = new cassiaAzure.Config({ "api": { "host": "http://10.10.10.25
 let GattClient= new cassiaAzure.Gatt(CassiaClient, {})
 GattClient.readCharacteristic({}, myCallback()) // This will error, because no mac is given to connect to.
 
-GattClient.readCharacteristic({ "mac": "12:34:56:78:90:A0", "handle": 42 }, myCallback())// This will connect to the device mac "12:34:56:78:90:A0" and read the value of handle 42
+// This will connect to the device mac "12:34:56:78:90:A0" and read the value of handle 42
+GattClient.readCharacteristic({ "mac": "12:34:56:78:90:A0", "handle": 42 }, myCallback())
 ```
 
 **Example:** The default `mac` can be overwritten in any method that takes a `mac` param.
@@ -150,3 +151,39 @@ GattClient.discoverAllServices({ "mac": "22:33:55:77:99:BB" }, myCallback()) // 
 // Third request uses default again.
 GattClient.discoverAllServices({}, myCallback()) // This will discover all Service on device mac "12:34:56:78:90:A0"
 ```
+
+***
+
+#### GattClient.discoverAllServices({Object}, callback)
+* Rerquires a `mac` to be set in the object.
+* Returns Array of services with `handle` and `uuid`
+
+***
+
+#### GattClient.discoverAllCharacteristics({Object}, callback)
+* Rerquires a `mac` to be set in the object.
+
+***
+
+#### GattClient.discoverAllCharacteristicsInService({Object}, callback)
+* Rerquires a `mac` AND `uuid` to be set in the object.
+```javascript
+GattClient.discoverAllCharacteristics({ "mac": "11:22:33:44:55:66", "uuid": "01332-3411-000001-3334343" }, myCallback())
+```
+
+***
+
+#### GattClient.readCharacteristic({Object}, callback)
+* Rerquires a `mac` AND `handle` to be set in the object.
+```javascript
+GattClient.readCharacteristic({ "mac": "12:34:56:78:90:A0", "handle": 42 }, myCallback())
+```
+
+***
+
+#### GattClient.readCharacteristic({Object}, callback)
+* Rerquires a `mac`, `handle` AND `value` to be set in the object.
+```javascript
+GattClient.writeCharacteristic({ "mac": "12:34:56:78:90:A0", "handle": 42, "value": 0 }, myCallback())
+```
+
