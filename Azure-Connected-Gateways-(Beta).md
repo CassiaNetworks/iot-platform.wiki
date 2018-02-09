@@ -1,3 +1,5 @@
+**NOTE:** The following will only work if you have registered your Gateway with your Azure IoT Hub service through Microsoft Azure. Also, the latest Cassia Azure libraries need to be installed on your Gateway. This service is currently in Beta and limited to select users.
+
 ## Connect to Azure IoT Hub
 In this example, I will be using the Azure IoT Node Library.
 
