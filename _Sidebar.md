@@ -1,5 +1,5 @@
 ### 3rd Party Application Support
-1. [Supported Features](Supported Features)
+1. [Supported Features](Supported-Features)
 2. [Development Environment](Development-Environment)
 3. [Connecting to Cassia Router](Connecting-to-Cassia-Router)
 4. Languages
