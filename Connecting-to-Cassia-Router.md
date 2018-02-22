@@ -18,3 +18,4 @@ scp -p 20022 FILENAME cassia@X.X.X.X:~/
 ### Configuration Tips
 - Make sure the DNS settings in `/etc/resolv.conf` is correct.
 - Please append your application script to `/root/start.sh` file, as a service to start together with the OS boots.
+- Do not change the container IP 10.10.10.253, otherwise you may lose connection.
