@@ -1,5 +1,5 @@
 ### Obtaining IP address
-Please connect your router to a network(Local/Internet). Connect your computer to the same network. Make sure that your computer can access the router via its IP address.
+Please connect your router to a network(Local/Internet). Connect your computer to the same network. Make sure that your computer can access the router via its IP address X.X.X.X.
 
 ### Use SSH to connect to Cassia Router
 Use ssh to login Cassia router, the default password is `cassia`.
