@@ -7,4 +7,8 @@
     - [Nodejs](Use-Nodejs)
         - [Cassia NPM](Cassia-NPM)
         - [Azure (Beta)](Azure-Connected-Gateways-(Beta))
-5. [Build in Utils & Packages](Build-in-Utils-&-Packages)
+5. Work on Microsoft Azure Cloud
+    - [How to install on Gateway](How-to-install-on-Gateway)
+    - [Message types](Message-types)
+    - [Remotely control the device](Remotely-control-the-device)
+6. [Build in Utils & Packages](Build-in-Utils-&-Packages)
