@@ -1,6 +1,4 @@
-### Welcome to the Cassia IoT Platform
-
-### 3rd-Party Application Support 
+### 3rd Party Application Support
 1. [Supported Features](Supported-Features)
 2. [Development Environment](Development-Environment)
 3. [Connecting to Cassia Router](Connecting-to-Cassia-Router)
@@ -9,4 +7,8 @@
     - [Nodejs](Use-Nodejs)
         - [Cassia NPM](Cassia-NPM)
         - [Azure (Beta)](Azure-Connected-Gateways-(Beta))
-5. [Build in Utils & Packages](Build-in-Utils-&-Packages)
+5. Work on Microsoft Azure Cloud
+    - [How to install on Gateway](How-to-install-on-Gateway)
+    - [Message types](Message-types)
+    - [Remotely control the device](Remotely-control-the-device)
+6. [Build in Utils & Packages](Build-in-Utils-&-Packages)
