@@ -66,5 +66,5 @@ s1100
 ```
 
 ### Step 6
-* Unplug the gateway and plug it back in.
+* Power cycle the gateway.
 * Check Azure IoT device twin for your device to show a `connected` state.
