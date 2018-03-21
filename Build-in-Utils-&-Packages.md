@@ -2,7 +2,7 @@
 
 | Name | Version | Note
 |---|---|---|
-| BlueZ | |
+| BlueZ | 5.31 |
 | Bluetoothd | 
 | Dbus | |
 | Python 2 | 2.7 |
