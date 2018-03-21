@@ -7,7 +7,7 @@
     - [Nodejs](Use-Nodejs)
         - [Cassia NPM](Cassia-NPM)
         - [Azure (Beta)](Azure-Connected-Gateways-(Beta))
-5. [Work on Microsoft Azure IoT](Work-on-Microsoft-Azure-IoT)
+5. Work on Microsoft Azure IoT
     - [How to install Cassia Azure package on Gateway](How-to-install-Cassia-Azure-package-on-Gateway)
     - [Message types](Message-types)
     - [Remotely control the device](Remotely-control-the-device)
