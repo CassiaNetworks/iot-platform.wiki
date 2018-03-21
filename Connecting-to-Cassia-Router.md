@@ -6,7 +6,7 @@ Use ssh to login Cassia router, the default password is `cassia`.
 ```
 ssh -p 20022 cassia@X.X.X.X
 ``` 
-Root privilege is supported. Type `su` to switch to root. The password is `cassia` too.
+Root privilege is supported. Type `su` to switch to root. The username and password are both `cassia`.
 
 
 ### Copy file to Cassia Router
