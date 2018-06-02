@@ -2,7 +2,7 @@ The following examples will show you how to connect to the local API and allow y
 
 ## External NPM libraries
 
-In the examples below you will not a reference to `eventsource` and `pm2` please install the libraries before proceeding.
+In the examples below you will use a reference to `eventsource` and `pm2`, please install the libraries before proceeding.
 
 **Note:** While you can install the following NPM's on the device itself it will be much faster and easier to simply install on your local development environment first then transfer the npm_modules folder to the project directory on the gateway.
 
