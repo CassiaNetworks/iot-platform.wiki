@@ -12,3 +12,4 @@
     - [Message types](Message-types)
     - [Remotely control the device](Remotely-control-the-device)
 6. [Build in Utils & Packages](Build-in-Utils-&-Packages)
+7. [Package your application](Package-your-application)
