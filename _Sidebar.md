@@ -11,5 +11,5 @@
     - [How to install Cassia Azure package on Gateway](How-to-install-Cassia-Azure-package-on-Gateway)
     - [Message types](Message-types)
     - [Remotely control the device](Remotely-control-the-device)
-6. [Build in Utils & Packages](Build-in-Utils-&-Packages)
+6. [Built in Utils & Packages](Built-in-Utils-&-Packages)
 7. [Package your application](Package-your-application)
