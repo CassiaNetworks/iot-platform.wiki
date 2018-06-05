@@ -17,5 +17,6 @@ scp -p 20022 FILENAME cassia@X.X.X.X:~/
 
 ### Configuration Tips
 - Make sure the DNS settings in `/etc/resolv.conf` is correct.
-- Please append your application script to `/root/start.sh` file, as a service to start together with the OS boots.
+- The Ubuntu container's startup script is /root/start.sh, and the file is not modifiable to ensure that relevant functionalities are working well. Users can add your own startup script. Please place it under /root/apps directory. This script will start together with the OS boots.
+- Package your application in the way described in the next section to be supported by Cassia upgrade/troubleshoot system.
 - Do not change the container IP 10.10.10.253, otherwise you may lose connection.
