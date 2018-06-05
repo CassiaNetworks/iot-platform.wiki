@@ -1,10 +1,10 @@
 - Ubuntu system inside of LXC container
-- Languages: Nodejs, Python (with some common packages)
+- Languages: Nodejs, Python (with some common packages built-in)
 - GCC 
 - apt-get to get some opensource packages from Internet
 - 128MB memory reserved for Ubuntu system
 - 2GB disk storage
 - Works with Cassia Access Controller for Cassia image remote upgrade
-- 3rd-party app provision/upgrade via local network only
-- 3rd-party app debug via local network only
+- 3rd-party app provision/upgrade 
+- 3rd-party app debug 
 - Remote support from Cassia 
