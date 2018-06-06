@@ -8,7 +8,7 @@
         - [Cassia NPM](Cassia-NPM)
         - [Azure (Beta)](Azure-Connected-Gateways-(Beta))
 5. Work on Microsoft Azure IoT
-    - [How to install on Gateway](How-to-install-on-Gateway)
+    - [How to install Cassia Azure package on Cassia router](How-to-install-Cassia-Azure-package-on-Cassia-router)
     - [Message types](Message-types)
     - [Remotely control the device](Remotely-control-the-device)
 6. [Built in Utils & Packages](Built-in-Utils-&-Packages)
