@@ -17,7 +17,7 @@ $ sudo apt-get install nano
 
 ### Step 2
 * Close your SSH connection with the Gateway
-* Go to Github (https://github.com/AcaciaNetworks/iot-platform) and download the zip file included in the package.
+* Go to Github (https://github.com/CassiaNetworks/iot-platform/blob/master/cassiaAzureConnect.zip) and download the zip file included in the package.
 * Once downloaded SCP the zip file to the gateway.
 ```bash
 $ scp -P 20022 cassiaAzureConnect.zip cassia@192.168.1.XXX:~/
